@@ -1,0 +1,407 @@
+{
+  "items": [
+    {
+      "id": "sonic",
+      "name": "Sonic the Hedgehog",
+      "category": "personajes",
+      "tag": "Héroe",
+      "image": "assets/sonic.svg",
+      "color": "#0066FF",
+      "short": "El erizo azul más rápido del mundo, defensor de la libertad y enemigo jurado del Dr. Eggman.",
+      "description": "Sonic es un erizo azul antropomórfico con la habilidad de correr a velocidades supersónicas. Nacido en Christmas Island, Sonic viaja por el mundo luchando contra la tiranía del Dr. Eggman y protegiendo a los inocentes. Su actitud despreocupada, su amor por la aventura y su fuerte sentido de la justicia lo han convertido en el ícono insignia de SEGA.",
+      "firstAppearance": "Rad Mobile (cameo, 1991) / Sonic the Hedgehog (1991)",
+      "abilities": [
+        "Súper velocidad",
+        "Spin Dash",
+        "Homing Attack",
+        "Super Sonic (con las 7 Esmeraldas)"
+      ],
+      "stats": {
+        "speed": 100,
+        "power": 60,
+        "intelligence": 75
+      }
+    },
+    {
+      "id": "tails",
+      "name": "Miles \"Tails\" Prower",
+      "category": "personajes",
+      "tag": "Aliado",
+      "image": "assets/tails.svg",
+      "color": "#FFB020",
+      "short": "Zorro de dos colas, genio de la mecánica y el mejor amigo inseparable de Sonic.",
+      "description": "Miles Prower, conocido como Tails, es un joven zorro de dos colas que le permiten volar como un helicóptero. Es un brillante inventor y mecánico que crea aviones y gadgets para ayudar a Sonic. A pesar de su timidez inicial, Tails ha demostrado un valor enorme y es el compañero más leal del erizo azul.",
+      "firstAppearance": "Sonic the Hedgehog 2 (1992)",
+      "abilities": [
+        "Vuelo con sus dos colas",
+        "Genio mecánico",
+        "Pilotaje del Tornado",
+        "Spin Dash"
+      ],
+      "stats": {
+        "speed": 80,
+        "power": 45,
+        "intelligence": 95
+      }
+    },
+    {
+      "id": "knuckles",
+      "name": "Knuckles the Echidna",
+      "category": "personajes",
+      "tag": "Guardián",
+      "image": "assets/knuckles.svg",
+      "color": "#E53935",
+      "short": "El último equidna, guardián de la Master Emerald en Angel Island.",
+      "description": "Knuckles es un equidna rojo serio y poderoso, último descendiente de una antigua civilización. Su deber sagrado es proteger la Master Emerald en Angel Island. Aunque fue engañado por Eggman para pelear contra Sonic, se convirtió en uno de sus aliados más fuertes y confiables. Es terco, pero tiene un corazón noble.",
+      "firstAppearance": "Sonic the Hedgehog 3 (1994)",
+      "abilities": [
+        "Súper fuerza",
+        "Escalar paredes",
+        "Planear en el aire",
+        "Golpes sísmicos"
+      ],
+      "stats": {
+        "speed": 65,
+        "power": 100,
+        "intelligence": 70
+      }
+    },
+    {
+      "id": "amy",
+      "name": "Amy Rose",
+      "category": "personajes",
+      "tag": "Héroe",
+      "image": "assets/amy.svg",
+      "color": "#FF69B4",
+      "short": "Eriza rosada optimista y valiente, armada con su poderoso Piko Piko Hammer.",
+      "description": "Amy Rose es una eriza rosada llena de energía, optimismo y determinación. Se autoproclama la novia de Sonic y lo persigue en sus aventuras. Aunque a veces es impulsiva, Amy posee un gran corazón y una fuerza sorprendente gracias a su martillo Piko Piko. Siempre lucha por proteger a sus amigos y por lo que cree correcto.",
+      "firstAppearance": "Sonic CD (1993)",
+      "abilities": [
+        "Piko Piko Hammer",
+        "Gran agilidad",
+        "Intuición con cartas del tarot",
+        "Determinación inquebrantable"
+      ],
+      "stats": {
+        "speed": 75,
+        "power": 75,
+        "intelligence": 72
+      }
+    },
+    {
+      "id": "shadow",
+      "name": "Shadow the Hedgehog",
+      "category": "personajes",
+      "tag": "Antihéroe",
+      "image": "assets/shadow.svg",
+      "color": "#7C3AED",
+      "short": "La forma de vida definitiva, creado para ser el arma perfecta.",
+      "description": "Shadow es un erizo negro con franjas rojas creado por el Profesor Gerald Robotnik hace más de 50 años como \"la forma de vida definitiva\". Tras una trágica pérdida, Shadow lucha por encontrar su propósito. Posee habilidades similares a las de Sonic, pero complementadas con el poder del Chaos Control, que le permite manipular el tiempo y el espacio.",
+      "firstAppearance": "Sonic Adventure 2 (2001)",
+      "abilities": [
+        "Chaos Control",
+        "Chaos Spear",
+        "Súper velocidad",
+        "Super Shadow (con las 7 Esmeraldas)"
+      ],
+      "stats": {
+        "speed": 95,
+        "power": 85,
+        "intelligence": 85
+      }
+    },
+    {
+      "id": "eggman",
+      "name": "Dr. Eggman",
+      "category": "personajes",
+      "tag": "Villano",
+      "image": "assets/eggman.svg",
+      "color": "#FFD700",
+      "short": "Genio malvado con un IQ de 300 que sueña con construir su propio imperio, Eggmanland.",
+      "description": "El Dr. Ivo \"Eggman\" Robotnik es un científico brillante pero malvado con un coeficiente intelectual de 300. Su objetivo es conquistar el mundo y construir Eggmanland, una utopía mecánica. Para lograrlo, captura animales y los convierte en robots (Badniks), y busca las Chaos Emeralds para alimentar sus máquinas de guerra.",
+      "firstAppearance": "Sonic the Hedgehog (1991)",
+      "abilities": [
+        "Genio de la robótica",
+        "Ejército de Badniks",
+        "Naves y mechas Egg Mobile",
+        "IQ de 300"
+      ],
+      "stats": {
+        "speed": 40,
+        "power": 70,
+        "intelligence": 100
+      }
+    },
+    {
+      "id": "sonic1",
+      "name": "Sonic the Hedgehog (1991)",
+      "category": "juegos",
+      "tag": "Clásico",
+      "image": "assets/sonic-hero.png",
+      "color": "#0066FF",
+      "short": "El juego que lo empezó todo. Velocidad, anillos y actitud en Sega Genesis.",
+      "description": "El juego que introdujo a Sonic al mundo y estableció a SEGA como competidor directo en la era de los 16 bits. Con su revolucionario enfoque en la velocidad, niveles coloridos y una banda sonora inolvidable, Sonic the Hedgehog redefinió los juegos de plataformas. Sonic debe recorrer South Island para detener los planes del Dr. Robotnik.",
+      "firstAppearance": "Sega Genesis / Mega Drive (1991)",
+      "abilities": [
+        "Plataformas a alta velocidad",
+        "6 Zonas icónicas",
+        "Special Stages con Chaos Emeralds",
+        "Banda sonora de Masato Nakamura"
+      ],
+      "stats": {
+        "speed": 90,
+        "power": 70,
+        "intelligence": 80
+      }
+    },
+    {
+      "id": "sonic2",
+      "name": "Sonic the Hedgehog 2",
+      "category": "juegos",
+      "tag": "Clásico",
+      "image": "assets/tails.svg",
+      "color": "#FFB020",
+      "short": "La secuela legendaria que introdujo a Tails y el icónico Spin Dash.",
+      "description": "Sonic 2 amplió todo lo que hizo grande al original: niveles más grandes, más rápidos y la introducción de Miles \"Tails\" Prower como compañero jugable. También debutó el Spin Dash, movimiento que se volvería esencial en la saga. El juego culmina en la épica batalla contra el Death Egg de Eggman.",
+      "firstAppearance": "Sega Genesis / Mega Drive (1992)",
+      "abilities": [
+        "Spin Dash",
+        "Modo cooperativo con Tails",
+        "Super Sonic por primera vez",
+        "7 Chaos Emeralds"
+      ],
+      "stats": {
+        "speed": 95,
+        "power": 75,
+        "intelligence": 82
+      }
+    },
+    {
+      "id": "sonic3k",
+      "name": "Sonic 3 & Knuckles",
+      "category": "juegos",
+      "tag": "Clásico",
+      "image": "assets/knuckles.svg",
+      "color": "#E53935",
+      "short": "La aventura definitiva de la era clásica, con Knuckles como personaje jugable.",
+      "description": "La unión de Sonic 3 y Sonic & Knuckles creó la experiencia definitiva de la era clásica. Introdujo a Knuckles, los escudos elementales y la posibilidad de guardar partida. La historia épica en Angel Island y la batalla contra el Death Egg consolidaron este título como uno de los mejores plataformas de la historia.",
+      "firstAppearance": "Sega Genesis / Mega Drive (1994)",
+      "abilities": [
+        "3 personajes jugables",
+        "Escudos elementales",
+        "Super/Hyper formas",
+        "Historia épica conectada"
+      ],
+      "stats": {
+        "speed": 92,
+        "power": 90,
+        "intelligence": 85
+      }
+    },
+    {
+      "id": "sonicmania",
+      "name": "Sonic Mania",
+      "category": "juegos",
+      "tag": "Moderno",
+      "image": "assets/sonic.svg",
+      "color": "#00D26A",
+      "short": "Un regreso glorioso al 2D clásico, creado por fans para fans.",
+      "description": "Sonic Mania es una carta de amor a la era clásica de Sonic, desarrollada por Christian Whitehead y equipos de fans junto a SEGA. Combina zonas clásicas reimaginadas con nuevas zonas originales, animaciones estilo pixel art impecables y una jugabilidad pulida que captura la magia de los originales de Genesis.",
+      "firstAppearance": "PS4 / Xbox One / Switch / PC (2017)",
+      "abilities": [
+        "Zonas clásicas y nuevas",
+        "Drop Dash",
+        "Modo Encore",
+        "Estilo 16-bit perfeccionado"
+      ],
+      "stats": {
+        "speed": 93,
+        "power": 80,
+        "intelligence": 88
+      }
+    },
+    {
+      "id": "sonicfrontiers",
+      "name": "Sonic Frontiers",
+      "category": "juegos",
+      "tag": "Moderno",
+      "image": "assets/sonic.svg",
+      "color": "#6B8CFF",
+      "short": "La primera aventura de mundo abierto (\"zonas abiertas\") de Sonic.",
+      "description": "Sonic Frontiers llevó a Sonic a las Starfall Islands, un vasto mundo abierto lleno de misterios, plataformas y enemigos colosales. Combina exploración libre con los tradicionales niveles cibernéticos. El juego renovó la fórmula 3D de la saga con un enfoque en la libertad y el combate.",
+      "firstAppearance": "PS5 / Xbox Series / Switch / PC (2022)",
+      "abilities": [
+        "Mundo abierto (Open Zone)",
+        "Árbol de habilidades y combate",
+        "Ciberespacio",
+        "Historia emotiva"
+      ],
+      "stats": {
+        "speed": 96,
+        "power": 85,
+        "intelligence": 80
+      }
+    },
+    {
+      "id": "greenhill",
+      "name": "Green Hill Zone",
+      "category": "zonas",
+      "tag": "Clásica",
+      "image": "assets/sonic-hero.png",
+      "color": "#00D26A",
+      "short": "La zona más icónica de los videojuegos: colinas verdes, palmeras y loopings.",
+      "description": "Green Hill Zone es el primer nivel de Sonic the Hedgehog (1991) y uno de los escenarios más reconocibles en la historia de los videojuegos. Sus colinas en forma de tablero de ajedrez, cascadas, palmeras tropicales y loopings perfectamente diseñados establecieron la identidad visual y jugable de toda la franquicia.",
+      "firstAppearance": "Sonic the Hedgehog (1991)",
+      "abilities": [
+        "Loopings icónicos",
+        "Puentes colapsables",
+        "Manantiales y pinball",
+        "Estética tropical inolvidable"
+      ],
+      "stats": {
+        "speed": 90,
+        "power": 50,
+        "intelligence": 60
+      }
+    },
+    {
+      "id": "chemicalplant",
+      "name": "Chemical Plant Zone",
+      "category": "zonas",
+      "tag": "Clásica",
+      "image": "assets/eggman.svg",
+      "color": "#A855F7",
+      "short": "Fábrica química llena de tubos, agua morada y la famosa música pegadiza.",
+      "description": "Chemical Plant Zone, del Sonic the Hedgehog 2, es una mega-fábrica industrial de Eggman llena de tubos de transporte, piscinas de \"Mega Mack\" rosa y plataformas vertiginosas. Es famosa por su sección submarina de tensión y por tener una de las melodías más queridas de toda la saga.",
+      "firstAppearance": "Sonic the Hedgehog 2 (1992)",
+      "abilities": [
+        "Tubos de alta velocidad",
+        "Secciones bajo el agua",
+        "Plataformas móviles",
+        "Música legendaria"
+      ],
+      "stats": {
+        "speed": 85,
+        "power": 60,
+        "intelligence": 65
+      }
+    },
+    {
+      "id": "studiopolis",
+      "name": "Studiopolis Zone",
+      "category": "zonas",
+      "tag": "Moderna",
+      "image": "assets/sonic.svg",
+      "color": "#F59E0B",
+      "short": "Una ciudad-espectáculo de neón inspirada en los estudios de TV y el entretenimiento.",
+      "description": "Studiopolis Zone es una de las nuevas zonas originales de Sonic Mania. Ambientada en una vibrante ciudad de espectáculos con luces de neón, antenas de televisión y escenarios de película, destaca por su creatividad, sus mecánicas únicas (como la máquina de palomitas) y su increíble banda sonora.",
+      "firstAppearance": "Sonic Mania (2017)",
+      "abilities": [
+        "Estética neón de TV",
+        "Máquina de palomitas",
+        "Transmisiones por antena",
+        "Banda sonora excepcional"
+      ],
+      "stats": {
+        "speed": 88,
+        "power": 55,
+        "intelligence": 70
+      }
+    },
+    {
+      "id": "rings",
+      "name": "Anillos Dorados",
+      "category": "powerups",
+      "tag": "Power-up",
+      "image": "assets/sonic.svg",
+      "color": "#FFD700",
+      "short": "Los icónicos anillos dorados que protegen a Sonic de perder una vida.",
+      "description": "Los anillos dorados son el objeto más emblemático de la saga. Al recogerlos, protegen a Sonic y a sus amigos de un golpe enemigo (a cambio de perder los anillos). Reunir 100 anillos otorga una vida extra, y en muchos juegos son la llave para acceder a las Special Stages.",
+      "firstAppearance": "Sonic the Hedgehog (1991)",
+      "abilities": [
+        "Protección contra daño",
+        "100 anillos = 1 vida extra",
+        "Acceso a Special Stages",
+        "Moneda y energía en zonas especiales"
+      ],
+      "stats": {
+        "speed": 50,
+        "power": 70,
+        "intelligence": 30
+      }
+    },
+    {
+      "id": "chaos-emerald-power",
+      "name": "Poder del Caos",
+      "category": "powerups",
+      "tag": "Power-up",
+      "image": "assets/shadow.svg",
+      "color": "#00D26A",
+      "short": "La energía ilimitada que emana de las Chaos Emeralds y permite transformaciones legendarias.",
+      "description": "Las Chaos Emeralds generan una fuente infinita de energía conocida como Poder del Caos. Quienes logran dominarlas pueden usar habilidades como Chaos Control (manipular tiempo y espacio) o transformarse en formas súper poderosas como Super Sonic, Super Shadow o Super Knuckles.",
+      "firstAppearance": "Sonic the Hedgehog (1991)",
+      "abilities": [
+        "Transformación Super",
+        "Chaos Control",
+        "Energía ilimitada",
+        "Amplificación de habilidades"
+      ],
+      "stats": {
+        "speed": 100,
+        "power": 100,
+        "intelligence": 90
+      }
+    }
+  ],
+  "emeralds": [
+    {
+      "id": "emerald1",
+      "name": "Esmeralda Azul",
+      "color": "#3B82F6",
+      "meaning": "Paz y serenidad",
+      "power": "Calma la mente y estabiliza la energía del caos."
+    },
+    {
+      "id": "emerald2",
+      "name": "Esmeralda Amarilla",
+      "color": "#FACC15",
+      "meaning": "Esperanza y alegría",
+      "power": "Ilumina el camino incluso en la oscuridad."
+    },
+    {
+      "id": "emerald3",
+      "name": "Esmeralda Rosa",
+      "color": "#EC4899",
+      "meaning": "Amor y compasión",
+      "power": "Fortalece los lazos entre aliados."
+    },
+    {
+      "id": "emerald4",
+      "name": "Esmeralda Verde",
+      "color": "#22C55E",
+      "meaning": "Vida y crecimiento",
+      "power": "Renueva la energía vital y la naturaleza."
+    },
+    {
+      "id": "emerald5",
+      "name": "Esmeralda Roja",
+      "color": "#EF4444",
+      "meaning": "Pasión y valor",
+      "power": "Enciende la fuerza interior para seguir luchando."
+    },
+    {
+      "id": "emerald6",
+      "name": "Esmeralda Celeste",
+      "color": "#22D3EE",
+      "meaning": "Sabiduría y claridad",
+      "power": "Otorga visión y enfoque en momentos críticos."
+    },
+    {
+      "id": "emerald7",
+      "name": "Esmeralda Blanca",
+      "color": "#E5E7EB",
+      "meaning": "Pureza y equilibrio",
+      "power": "Armoniza el poder de todas las esmeraldas."
+    }
+  ]
+}
