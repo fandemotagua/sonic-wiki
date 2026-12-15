@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#3a0a2a"/><stop offset="100%" stop-color="#1a0512"/></linearGradient>
+    <linearGradient id="pink" x1="0" y1="0" x2="0.3" y2="1"><stop offset="0%" stop-color="#ff9ecf"/><stop offset="100%" stop-color="#ec4899"/></linearGradient>
+  </defs>
+  <rect width="320" height="320" rx="28" fill="url(#bg)"/>
+  <ellipse cx="160" cy="165" rx="110" ry="105" fill="#ff69b4" fill-opacity="0.12"/>
+  <!-- dress/body -->
+  <path d="M110 220 L95 300 L225 300 L210 220 Z" fill="#e53935"/>
+  <path d="M115 225 L160 210 L205 225 L200 255 L120 255 Z" fill="#fff" opacity="0.9"/>
+  <!-- head -->
+  <ellipse cx="160" cy="150" rx="70" ry="65" fill="url(#pink)"/>
+  <!-- quills/hair -->
+  <path d="M95 150 L45 130 L100 125 Z" fill="url(#pink)"/>
+  <path d="M95 175 L45 185 L105 160 Z" fill="url(#pink)"/>
+  <path d="M225 150 L275 130 L220 125 Z" fill="url(#pink)"/>
+  <path d="M225 175 L275 185 L215 160 Z" fill="url(#pink)"/>
+  <!-- headband -->
+  <path d="M95 130 Q160 105 225 130" fill="none" stroke="#e53935" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="160" cy="108" r="8" fill="#ffd700"/>
+  <!-- ears -->
+  <path d="M125 100 L110 50 L160 88 Z" fill="url(#pink)"/>
+  <path d="M127 96 L117 62 L152 90 Z" fill="#ffd1e6"/>
+  <path d="M195 100 L210 50 L160 88 Z" fill="url(#pink)"/>
+  <path d="M193 96 L203 62 L168 90 Z" fill="#ffd1e6"/>
+  <!-- muzzle -->
+  <ellipse cx="175" cy="165" rx="42" ry="36" fill="#fde8d7"/>
+  <ellipse cx="185" cy="142" rx="26" ry="22" fill="#fde8d7"/>
+  <!-- eyes -->
+  <ellipse cx="170" cy="132" rx="15" ry="20" fill="#fff"/>
+  <ellipse cx="202" cy="132" rx="13" ry="18" fill="#fff"/>
+  <ellipse cx="176" cy="136" rx="8" ry="13" fill="#4ade80"/>
+  <ellipse cx="206" cy="136" rx="7" ry="11" fill="#4ade80"/>
+  <ellipse cx="178" cy="134" rx="4.5" ry="7" fill="#111"/>
+  <ellipse cx="208" cy="134" rx="4" ry="6" fill="#111"/>
+  <ellipse cx="180" cy="129" rx="3" ry="3" fill="#fff"/>
+  <ellipse cx="210" cy="129" rx="2.5" ry="2.5" fill="#fff"/>
+  <!-- lashes -->
+  <path d="M155 125 L148 118 M158 120 L154 112 M208 120 L214 113 M214 126 L222 120" stroke="#7a2048" stroke-width="2" stroke-linecap="round"/>
+  <!-- nose mouth -->
+  <ellipse cx="220" cy="156" rx="8" ry="6" fill="#1a1a1a"/>
+  <path d="M208 174 Q220 184 210 188" fill="none" stroke="#8a5a3a" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- hammer hint -->
+  <rect x="245" y="200" width="14" height="90" rx="4" fill="#fbbf24" transform="rotate(15 252 245)"/>
+  <rect x="230" y="190" width="50" height="35" rx="6" fill="#fbbf24" transform="rotate(15 255 207)"/>
+  <rect x="235" y="195" width="40" height="25" rx="4" fill="#ef4444" transform="rotate(15 255 207)"/>
+  <!-- boots -->
+  <ellipse cx="135" cy="298" rx="34" ry="14" fill="#e53935"/><rect x="112" y="282" width="46" height="16" rx="6" fill="#e53935"/>
+  <ellipse cx="195" cy="298" rx="34" ry="14" fill="#e53935"/><rect x="172" y="282" width="46" height="16" rx="6" fill="#e53935"/>
+  <text x="160" y="48" font-family="Arial Black,Arial,sans-serif" font-weight="900" font-size="28" fill="#ff9ecf" text-anchor="middle">AMY</text>
+</svg>

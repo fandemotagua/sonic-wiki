@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#2a1a0a"/><stop offset="100%" stop-color="#120c04"/></linearGradient>
+  </defs>
+  <rect width="320" height="320" rx="28" fill="url(#bg)"/>
+  <ellipse cx="160" cy="170" rx="115" ry="110" fill="#ffd700" fill-opacity="0.07"/>
+  <!-- body -->
+  <ellipse cx="160" cy="235" rx="85" ry="70" fill="#e53935"/>
+  <path d="M100 200 L160 260 L220 200" fill="#ffd700" opacity="0.9"/>
+  <circle cx="160" cy="235" r="10" fill="#1a1a1a" stroke="#ffd700" stroke-width="3"/>
+  <!-- legs -->
+  <rect x="125" y="285" width="20" height="20" rx="4" fill="#1a1a1a"/>
+  <rect x="175" y="285" width="20" height="20" rx="4" fill="#1a1a1a"/>
+  <!-- head (bald pink) -->
+  <ellipse cx="160" cy="120" rx="55" ry="50" fill="#f7c9a8"/>
+  <!-- goggles -->
+  <rect x="100" y="100" width="120" height="28" rx="8" fill="#1a1a1a"/>
+  <circle cx="130" cy="114" r="16" fill="#4da3ff" stroke="#888" stroke-width="3"/>
+  <circle cx="190" cy="114" r="16" fill="#4da3ff" stroke="#888" stroke-width="3"/>
+  <circle cx="134" cy="110" r="5" fill="#b3dcff"/>
+  <circle cx="194" cy="110" r="5" fill="#b3dcff"/>
+  <!-- nose -->
+  <ellipse cx="160" cy="148" rx="14" ry="10" fill="#f0a080"/>
+  <!-- mustache -->
+  <path d="M160 155 Q130 150 95 165 Q85 175 95 180 Q120 175 145 165 Q152 162 160 165 Q168 162 175 165 Q200 175 225 180 Q235 175 225 165 Q190 150 160 155 Z" fill="#8b4513"/>
+  <!-- smile -->
+  <path d="M140 175 Q160 190 180 175" fill="none" stroke="#8a5a3a" stroke-width="3" stroke-linecap="round"/>
+  <!-- arms -->
+  <path d="M85 210 L45 250" stroke="#e53935" stroke-width="18" stroke-linecap="round"/>
+  <path d="M235 210 L275 250" stroke="#e53935" stroke-width="18" stroke-linecap="round"/>
+  <circle cx="42" cy="255" r="14" fill="#fff1e6"/>
+  <circle cx="278" cy="255" r="14" fill="#fff1e6"/>
+  <text x="160" y="48" font-family="Arial Black,Arial,sans-serif" font-weight="900" font-size="22" fill="#ffd700" text-anchor="middle">DR. EGGMAN</text>
+</svg>

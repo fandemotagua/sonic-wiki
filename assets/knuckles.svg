@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#3a0a0a"/><stop offset="100%" stop-color="#1a0505"/></linearGradient>
+    <linearGradient id="red" x1="0" y1="0" x2="0.3" y2="1"><stop offset="0%" stop-color="#ff6b6b"/><stop offset="100%" stop-color="#c62828"/></linearGradient>
+  </defs>
+  <rect width="320" height="320" rx="28" fill="url(#bg)"/>
+  <ellipse cx="160" cy="165" rx="115" ry="105" fill="#e53935" fill-opacity="0.1"/>
+  <!-- dreadlocks -->
+  <g fill="url(#red)">
+    <ellipse cx="85" cy="185" rx="18" ry="55" transform="rotate(20 85 185)"/>
+    <ellipse cx="115" cy="210" rx="16" ry="50" transform="rotate(5 115 210)"/>
+    <ellipse cx="205" cy="210" rx="16" ry="50" transform="rotate(-5 205 210)"/>
+    <ellipse cx="235" cy="185" rx="18" ry="55" transform="rotate(-20 235 185)"/>
+  </g>
+  <!-- body -->
+  <ellipse cx="160" cy="240" rx="58" ry="55" fill="url(#red)"/>
+  <path d="M125 215 L160 270 L195 215 Z" fill="#fff1e6" opacity="0.95"/>
+  <!-- head -->
+  <ellipse cx="160" cy="145" rx="72" ry="65" fill="url(#red)"/>
+  <!-- muzzle -->
+  <ellipse cx="175" cy="162" rx="44" ry="36" fill="#f7e2c8"/>
+  <!-- crescent -->
+  <path d="M125 120 Q160 95 195 120 Q175 110 160 112 Q145 110 125 120 Z" fill="#fff1e6"/>
+  <!-- eyes -->
+  <g>
+    <path d="M150 130 L175 122 L175 150 L152 155 Z" fill="#fff"/>
+    <path d="M185 122 L205 132 L200 155 L180 150 Z" fill="#fff"/>
+    <ellipse cx="170" cy="140" rx="6" ry="10" fill="#7c3aed"/>
+    <ellipse cx="192" cy="140" rx="5" ry="9" fill="#7c3aed"/>
+    <ellipse cx="172" cy="140" rx="3.5" ry="6" fill="#111"/>
+    <ellipse cx="193" cy="140" rx="3" ry="5.5" fill="#111"/>
+  </g>
+  <!-- brow ridge -->
+  <path d="M145 118 L175 108 L210 122" fill="none" stroke="#8b1a1a" stroke-width="5" stroke-linecap="round"/>
+  <!-- nose -->
+  <ellipse cx="218" cy="158" rx="9" ry="7" fill="#1a1a1a"/>
+  <path d="M205 176 Q218 184 208 190" fill="none" stroke="#8a5a3a" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- fists with spikes -->
+  <g>
+    <ellipse cx="95" cy="255" rx="32" ry="28" fill="url(#red)"/>
+    <circle cx="78" cy="240" r="6" fill="#d1d5db"/><circle cx="92" cy="232" r="6" fill="#d1d5db"/>
+    <circle cx="108" cy="236" r="6" fill="#d1d5db"/><circle cx="118" cy="248" r="6" fill="#d1d5db"/>
+    <ellipse cx="225" cy="255" rx="32" ry="28" fill="url(#red)"/>
+    <circle cx="208" cy="240" r="6" fill="#d1d5db"/><circle cx="222" cy="232" r="6" fill="#d1d5db"/>
+    <circle cx="238" cy="236" r="6" fill="#d1d5db"/><circle cx="248" cy="248" r="6" fill="#d1d5db"/>
+  </g>
+  <!-- shoes -->
+  <ellipse cx="135" cy="296" rx="36" ry="14" fill="#ffd700"/><rect x="110" y="278" width="50" height="18" rx="6" fill="#e53935"/>
+  <ellipse cx="195" cy="298" rx="36" ry="14" fill="#ffd700"/><rect x="170" y="280" width="50" height="18" rx="6" fill="#e53935"/>
+  <text x="160" y="50" font-family="Arial Black,Arial,sans-serif" font-weight="900" font-size="24" fill="#ff8a80" text-anchor="middle">KNUCKLES</text>
+</svg>
